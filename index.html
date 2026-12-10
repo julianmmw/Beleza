@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#11120f" />
+  <meta name="description" content="Beleza Fitness: equipamiento esencial para entrenar." />
+  <title>Beleza Fitness | Equipamiento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">EQUIPAMIENTO PARA ENTRENAR <span class="announce-right">BELEZA FITNESS</span></div>
+  <header class="header">
+    <button class="menu-toggle" aria-label="Abrir menu" onclick="document.body.classList.toggle('menu-open')"><span></span><span></span></button>
+    <a class="brand" href="#top" aria-label="Beleza Fitness inicio"><span class="brand-mark" aria-hidden="true">B</span><span class="brand-name">BELEZA<span>FITNESS</span></span></a>
+    <nav class="nav"><a href="#shop">Productos</a><a href="#training">Rutina</a></nav>
+    <div class="header-actions"><button class="bag-button" onclick="toggleCart()" aria-label="Abrir carrito">CARRITO <span id="cart-count">0</span></button></div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1800&q=88" alt="Gimnasio listo para entrenar" /><div class="hero-image-overlay"></div><span class="image-index">BELEZA FITNESS</span><div class="hero-stamp">MOVE<br />WITH<br /><i>PURPOSE</i><b>*</b></div></div>
+      <div class="hero-content"><span class="eyebrow"><i></i> EQUIPAMIENTO DE ENTRENAMIENTO</span><h1>ENTRENA<br /><em>A TU RITMO.</em></h1><p>Elementos esenciales para moverte, entrenar y volver por mas.</p><a class="button button-lime" href="#shop">VER PRODUCTOS <span>&#8599;</span></a><div class="hero-bottom"><span>BELEZA FITNESS</span></div></div>
+    </section>
+    <section class="shop-section" id="shop"><div class="section-head"><div><span class="eyebrow">EQUIPAMIENTO</span><h2>LO ESENCIAL.</h2></div></div>
+      <div class="shop-toolbar"><span>10 PRODUCTOS</span><div class="filters" id="filters"><button class="filter active" data-category="all">TODOS <b>10</b></button><button class="filter" data-category="strength">FUERZA <b>03</b></button><button class="filter" data-category="conditioning">ACCESORIOS <b>04</b></button><button class="filter" data-category="hydration">HIDRATACION <b>03</b></button></div></div>
+      <div class="product-grid" id="products"></div>
+    </section>
+    <section class="training" id="training"><div class="training-visual"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1300&q=85" alt="Persona entrenando" /><div class="training-image-note">A TU RITMO</div><span class="image-index">PLAN DE ENTRENAMIENTO</span></div><div class="training-content"><span class="eyebrow"><i></i> RUTINA INICIAL</span><h2>ENCONTRA<br /><em>TU RITMO.</em></h2><p>Ingresa tu edad para ver una sugerencia general de rutina semanal.</p><form class="age-form" id="age-form"><label for="age">EDAD</label><div class="age-input-row"><input id="age" type="number" min="8" max="100" placeholder="Ej: 28" required /><button type="submit" class="button button-lime">VER RUTINA <span>&#8599;</span></button></div><small>Guia general. Adapta los ejercicios a tu experiencia y condicion.</small></form><div class="routine-result" id="routine-result" aria-live="polite"></div></div></section>
+  </main>
+  <footer><div class="footer-main"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">B</span><span class="brand-name">BELEZA<span>FITNESS</span></span></a><p>BELEZA FITNESS<br /><span>BUENOS AIRES</span></p><div class="footer-links"><a href="#shop">Productos</a><a href="#training">Rutina</a></div><div class="footer-social"><a href="https://wa.me/541144108002" target="_blank" rel="noreferrer">WHATSAPP &#8599;</a></div></div><div class="footer-bottom"><span>BELEZA FITNESS</span><span>EQUIPAMIENTO PARA ENTRENAR</span></div></footer>
+  <div class="cart-backdrop" id="cart-backdrop" onclick="toggleCart(false)"></div><aside class="cart-drawer" id="cart-drawer" aria-label="Carrito"><div class="cart-header"><div><span class="eyebrow">BELEZA FITNESS</span><h2>TU CARRITO <em id="bag-count-label">(0)</em></h2></div><button class="close-cart" onclick="toggleCart(false)" aria-label="Cerrar carrito">&times;</button></div><div class="cart-items" id="cart-items"></div><div class="cart-empty" id="cart-empty"><span>BF</span><p>Tu carrito esta vacio.</p><a href="#shop" onclick="toggleCart(false)">Ver productos &#8599;</a></div><div class="cart-footer" id="cart-footer"><div class="subtotal"><span>SUBTOTAL</span><strong id="subtotal">$0</strong></div><p>Consulta disponibilidad y entrega por WhatsApp.</p><button class="button button-lime whatsapp-order" onclick="sendOrder()">CONSULTAR POR WHATSAPP <span>&#8599;</span></button></div></aside>
+  <div class="toast" id="toast">AGREGADO AL CARRITO <span>*</span></div>
+  <script src="app.js"></script>
+</body>
+</html>
